@@ -1,0 +1,1 @@
+Simple integration between PagerDuty and Slack using AWS services.
